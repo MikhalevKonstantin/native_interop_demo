@@ -1,0 +1,16 @@
+# Run with `dart run ffigen --config ffigen.yaml`.
+name: NativeInteropDemoBindings
+description: |
+  Bindings for `src/native_interop_demo.h`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: 'lib/native_interop_demo_bindings_generated.dart'
+headers:
+  entry-points:
+    - 'src/native_interop_demo.h'
+  include-directives:
+    - 'src/native_interop_demo.h'
+ffi-native:
+comments:
+  style: any
+  length: full
